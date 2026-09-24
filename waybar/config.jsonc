@@ -5,7 +5,7 @@
 
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["clock"],
-  "modules-right": ["cpu", "custom/cputemp", "memory", "battery"],
+  "modules-right": ["cpu", "temperature", "memory", "battery"],
 
   "hyprland/workspaces": {
     "disable-scroll": true,
@@ -21,10 +21,10 @@
     "format": "CPU {usage}%"
   },
 
-  "custom/cputemp": {
-    "exec": "sensors | grep -m1 'Tctl' | awk '{print $2}'",
+  "temperature": {
+    "thermal-zone": 0,
     "interval": 3,
-    "format": "{}",
+    "format": "{temperatureC}°C",
     "tooltip": false
   },
 
@@ -37,4 +37,3 @@
     "format": "{capacity}%"
   }
 }
-

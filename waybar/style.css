@@ -15,7 +15,7 @@ window#waybar {
 #clock,
 #cpu,
 #memory,
-#custom-cputemp,
+#temperature,
 #battery {
   background: rgba(255, 255, 255, 0.9);
   padding: 0px 6px;      
