@@ -3,14 +3,13 @@
   "position": "top",
   "height": 24,
 
-  "modules-left": ["ext/workspaces", "custom/tasks"],
+  "modules-left": ["hyprland/workspaces", "custom/tasks"],
   "modules-center": ["clock"],
   "modules-right": ["cpu", "temperature", "memory", "wireplumber", "network", "battery"],
 
-  "ext/workspaces": {
+  "hyprland/workspaces": {
     "format": "{id}",
-    "on-click": "activate",
-    "sort-by-id": true
+    "sort-by": "number"
   },
 
   "clock": {
