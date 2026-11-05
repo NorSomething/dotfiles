@@ -50,12 +50,11 @@ or
 ```bash
 ./restore.sh
 ```
-
 ## Notes
 - Only items that already exist are backed up, nothing is created if it was not there to begin with.
 - A restart after the install is recommended, although not compulsary.
 - The screenshot wallpaper for the i3 rice is different from what actually gets installed. (This readme is a long time due so some stuff is different in the SS) :P
 
 # Todo
-- [ ] Port the hyprland configs to lua.
+- [x] Port the hyprland configs to lua.
 - [ ] Use relative paths(?) in the scripts.

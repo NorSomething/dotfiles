@@ -16,7 +16,9 @@ window#waybar {
 #cpu,
 #memory,
 #temperature,
-#battery {
+#battery,
+#wireplumber,
+#network {
   background: rgba(255, 255, 255, 0.9);
   padding: 0px 6px;      
   margin: 0 2px;
@@ -25,14 +27,32 @@ window#waybar {
 }
 
 #workspaces button {
-  padding: 0px 8px;    
-  margin: 0;
-  background: transparent;
+  color: black;
+  padding: 0 7px;
+  margin: 0 1px;
   border: none;
   border-bottom: 2px solid transparent;
+  border-radius: 4px;
   min-height: 0;
+  background: transparent;
+  box-shadow: none;
+  text-shadow: none;
+  transition: background-color 120ms ease;
+}
+
+#custom-tasks {
+    padding: 0 10px;
+}
+
+#workspaces button:hover {
+  background: rgba(0, 0, 0, 0.08);
 }
 
 #workspaces button.active {
   border-bottom: 2px solid black;
+  border-radius: 0;
+}
+
+#workspaces button.empty {
+  opacity: 0.55;
 }

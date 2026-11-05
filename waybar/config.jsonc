@@ -3,22 +3,26 @@
   "position": "top",
   "height": 24,
 
-  "modules-left": ["hyprland/workspaces"],
+  "modules-left": ["ext/workspaces", "custom/tasks"],
   "modules-center": ["clock"],
-  "modules-right": ["cpu", "temperature", "memory", "battery"],
+  "modules-right": ["cpu", "temperature", "memory", "wireplumber", "network", "battery"],
 
-  "hyprland/workspaces": {
-    "disable-scroll": true,
-    "format": "{name}"
+  "ext/workspaces": {
+    "format": "{id}",
+    "on-click": "activate",
+    "sort-by-id": true
   },
 
   "clock": {
     "interval" : 1,
-    "format": "{:%H:%M}"
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A, %B %d, %Y}",
+    "on-click": "gnome-calendar"
   },
 
   "cpu": {
-    "format": "CPU {usage}%"
+    "format": "CPU {usage}%",
+    "on-click": "kitty -e htop"
   },
 
   "temperature": {
@@ -29,11 +33,37 @@
   },
 
   "memory": {
-    "format": "RAM {used:0.1f}G"
+    "format": "RAM {used:0.1f}G",
+    "on-click": "kitty -e htop"
+  },
+
+  "wireplumber": {
+    "format": "VOL {volume}%{icon}",
+    "format-muted": "VOL muted",
+    "format-icons": ["", ""],
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+  },
+
+  "network": {
+    "format-wifi": "NET {essid}",
+    "format-ethernet": "NET wired",
+    "format-disconnected": "NET off",
+    "tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+    "on-click": "kitty -e nmtui"
   },
 
   "battery": {
     "bat": "BAT1",
-    "format": "{capacity}%"
-  }
+    "format": "{capacity}%",
+//    "on-click": "gnome-control-center power"
+  },
+  "custom/tasks": {
+    "format": "Tasks",
+    "tooltip": false,
+    "on-click": "/home/nirmal/Programs/misc/tasklet/toggle.sh"
+}
+
 }
