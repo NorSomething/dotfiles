@@ -16,6 +16,9 @@ mkdir -p "$BACKUP_DIR"
 [ -d ~/.config/waybar ]    && cp -r ~/.config/waybar       "$BACKUP_DIR/"
 [ -d ~/.config/wofi ]      && cp -r ~/.config/wofi         "$BACKUP_DIR/"
 
+#for the sway rice
+[ -d ~/.config/sway ]      && cp -r ~/.config/sway         "$BACKUP_DIR/"
+
 #for both
 [ -d ~/.config/kitty ]              && cp -r ~/.config/kitty              "$BACKUP_DIR/"
 [ -f ~/.zshrc ]                     && cp    ~/.zshrc                      "$BACKUP_DIR/"

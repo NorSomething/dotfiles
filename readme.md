@@ -1,5 +1,5 @@
 # ze dotfiles
-Simple bashscripts to easily loadup my `hyprland`/`i3` setups.
+Simple bashscripts to easily loadup my `hyprland`/`i3`/`sway` setups.
 
 # Features
 
@@ -26,6 +26,13 @@ Simple bashscripts to easily loadup my `hyprland`/`i3` setups.
 - Different transparency for kitty in i3wm
 - Uses `feh` for wallpaper setup
 
+## sway
+
+- SwayFX setup with rounded corners, shadows, and blur
+- Uses the dedicated Wayland Rofi build and Waybar configuration
+- The installer currently targets Arch Linux and installs SwayFX and
+  `libinput-gestures` from the AUR
+
 # Usage
 
 ## Clone the repo
@@ -44,6 +51,10 @@ The backup script is ran automatically at the start of each rice scripts.
 or
 
 ./rice-i3.sh
+
+or
+
+./rice-sway.sh
 ```
 
 ## If you wish to revert back to your original configs
