@@ -1,0 +1,64 @@
+* {
+  font-size: 13px;
+  color: white;
+}
+
+window#waybar {
+  background: black;
+  padding: 0;
+  min-height: 0;
+}
+
+/* ze boxes */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#temperature,
+#battery,
+#pulseaudio,
+#network {
+  background: black;
+  color: white;
+  padding: 0px 6px;      
+  margin: 0 2px;
+  border-radius: 6px;
+  min-height: 0;
+}
+
+#workspaces button {
+  color: white;
+  padding: 0 7px;
+  margin: 0 1px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 4px;
+  min-height: 0;
+  background: transparent;
+  box-shadow: none;
+  text-shadow: none;
+  transition: background-color 120ms ease;
+}
+
+#custom-tasks {
+    padding: 0 10px;
+}
+
+#custom-cpu-power-profile {
+  padding: 0 10px;
+}
+
+#workspaces button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#workspaces button.active {
+  background: #89b4fa;
+  color: #11111b;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+#workspaces button.empty {
+  opacity: 0.55;
+}

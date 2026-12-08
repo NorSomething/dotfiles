@@ -31,7 +31,7 @@ Simple bashscripts to easily loadup my `hyprland`/`i3`/`sway` setups.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c9d0a6b8-2dca-4aca-b102-3971164b9d92" />
 
 - SwayFX setup with rounded corners, shadows, and blur
-- Uses the dedicated Wayland Rofi build and Waybar configuration
+- Uses Wofi plus a Sway-specific Waybar configuration
 - The installer currently targets Arch Linux and installs SwayFX and
   `libinput-gestures` from the AUR
 

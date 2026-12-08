@@ -11,7 +11,7 @@ sudo pacman -Syu --noconfirm
 
 echo "Installing Arch packages..."
 sudo pacman -S --needed --noconfirm \
-    waybar rofi-wayland kitty thunar \
+    waybar wofi kitty thunar \
     starship zsh git base-devel zoxide \
     zsh-autosuggestions zsh-syntax-highlighting brightnessctl playerctl \
     mako swaylock swayidle grim slurp wl-clipboard \
@@ -33,12 +33,12 @@ echo "Installing SwayFX and touchpad gesture support from the AUR..."
 yay -S --needed --noconfirm swayfx libinput-gestures
 
 echo "Copying configs..."
-mkdir -p "$HOME/.config/sway" "$HOME/.config/waybar" "$HOME/.config/rofi" \
+mkdir -p "$HOME/.config/sway" "$HOME/.config/waybar" "$HOME/.config/wofi" \
     "$HOME/.config/kitty" "$HOME/.config/fastfetch" "$HOME/wallpapers"
 
-cp -r "$repo_dir/sway/." "$HOME/.config/sway/"
-cp -r "$repo_dir/waybar/." "$HOME/.config/waybar/"
-cp -r "$repo_dir/rofi/." "$HOME/.config/rofi/"
+cp "$repo_dir/sway/config" "$HOME/.config/sway/config"
+cp -r "$repo_dir/sway/waybar/." "$HOME/.config/waybar/"
+cp -r "$repo_dir/sway/wofi/." "$HOME/.config/wofi/"
 cp -r "$repo_dir/kitty/." "$HOME/.config/kitty/"
 cp "$repo_dir/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
 cp "$repo_dir/.zshrc" "$HOME/.zshrc"
